@@ -1514,5 +1514,20 @@
         "url": "https://www.boliga.dk/bolig/2362818"
       }
     ]
+  },
+  "2026-11-29": {
+    "total_udbud": 124,
+    "tilgang_antal": 0,
+    "afgang_antal": 1,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "I G Smiths Alle 39, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 9475000,
+        "url": "https://www.boliga.dk/bolig/2340749"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
