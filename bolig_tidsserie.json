@@ -1529,5 +1529,20 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-11-30": {
+    "total_udbud": 124,
+    "tilgang_antal": 1,
+    "afgang_antal": 1,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Søstrand Alle 6, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 6195000,
+        "url": "https://www.boliga.dk/bolig/2381752"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }

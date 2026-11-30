@@ -44,6 +44,15 @@
     "byggeaar": 1936,
     "url": "https://www.boliga.dk/bolig/2383108"
   },
+  "2387797": {
+    "id": "2387797",
+    "adresse": "Hvidovre Strandvej 179, 2650 Hvidovre",
+    "pris": 4495000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1963,
+    "url": "https://www.boliga.dk/bolig/2387797"
+  },
   "2344081": {
     "id": "2344081",
     "adresse": "Engstrupgårdsvej 38, 2650 Hvidovre",
@@ -421,15 +430,6 @@
     "vaerelser": 5.0,
     "byggeaar": 1968,
     "url": "https://www.boliga.dk/bolig/2384792"
-  },
-  "2381752": {
-    "id": "2381752",
-    "adresse": "Søstrand Alle 6, 2650 Hvidovre",
-    "pris": 6195000,
-    "kvm": null,
-    "vaerelser": 4.0,
-    "byggeaar": 1972,
-    "url": "https://www.boliga.dk/bolig/2381752"
   },
   "2309345": {
     "id": "2309345",
