@@ -1561,5 +1561,51 @@
         "url": "https://www.boliga.dk/bolig/2338564"
       }
     ]
+  },
+  "2026-12-03": {
+    "total_udbud": 128,
+    "tilgang_antal": 3,
+    "afgang_antal": 2,
+    "prisnedsaettelse_antal": 3,
+    "afgaaet_huse": [
+      {
+        "adresse": "Helenas Alle 3, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 7995000,
+        "url": "https://www.boliga.dk/bolig/2369736"
+      },
+      {
+        "adresse": "Sydkærsvej 61, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 8495000,
+        "url": "https://www.boliga.dk/bolig/2342180"
+      }
+    ],
+    "prisnedsaettelser_huse": [
+      {
+        "adresse": "Ege Alle 42, 2650 Hvidovre",
+        "pris_for": 8245000,
+        "pris_efter": 7995000,
+        "besparelse": 250000,
+        "procent": 3.0,
+        "url": "https://www.boliga.dk/bolig/2365432"
+      },
+      {
+        "adresse": "Søstjernevej 26, 2650 Hvidovre",
+        "pris_for": 5695000,
+        "pris_efter": 5495000,
+        "besparelse": 200000,
+        "procent": 3.5,
+        "url": "https://www.boliga.dk/bolig/2379365"
+      },
+      {
+        "adresse": "Hædersdalvej 10, 2650 Hvidovre",
+        "pris_for": 8995000,
+        "pris_efter": 8495000,
+        "besparelse": 500000,
+        "procent": 5.6,
+        "url": "https://www.boliga.dk/bolig/2380296"
+      }
+    ]
   }
 }

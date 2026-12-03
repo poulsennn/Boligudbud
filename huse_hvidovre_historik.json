@@ -242,6 +242,15 @@
     "byggeaar": 1954,
     "url": "https://www.boliga.dk/bolig/2377920"
   },
+  "2379365": {
+    "id": "2379365",
+    "adresse": "Søstjernevej 26, 2650 Hvidovre",
+    "pris": 5495000,
+    "kvm": null,
+    "vaerelser": 5.0,
+    "byggeaar": 1939,
+    "url": "https://www.boliga.dk/bolig/2379365"
+  },
   "2385177": {
     "id": "2385177",
     "adresse": "Dalumvej 30, 2650 Hvidovre",
@@ -304,15 +313,6 @@
     "vaerelser": 5.0,
     "byggeaar": 1975,
     "url": "https://www.boliga.dk/bolig/2373763"
-  },
-  "2379365": {
-    "id": "2379365",
-    "adresse": "Søstjernevej 26, 2650 Hvidovre",
-    "pris": 5695000,
-    "kvm": null,
-    "vaerelser": 5.0,
-    "byggeaar": 1939,
-    "url": "https://www.boliga.dk/bolig/2379365"
   },
   "2374183": {
     "id": "2374183",
@@ -548,6 +548,15 @@
     "byggeaar": 1957,
     "url": "https://www.boliga.dk/bolig/2358968"
   },
+  "2388539": {
+    "id": "2388539",
+    "adresse": "Brøndbyskel 3, 2650 Hvidovre",
+    "pris": 6895000,
+    "kvm": null,
+    "vaerelser": 5.0,
+    "byggeaar": 1954,
+    "url": "https://www.boliga.dk/bolig/2388539"
+  },
   "2384613": {
     "id": "2384613",
     "adresse": "Engvænget 11, 2650 Hvidovre",
@@ -701,14 +710,14 @@
     "byggeaar": 1940,
     "url": "https://www.boliga.dk/bolig/2362040"
   },
-  "2369736": {
-    "id": "2369736",
-    "adresse": "Helenas Alle 3, 2650 Hvidovre",
+  "2365432": {
+    "id": "2365432",
+    "adresse": "Ege Alle 42, 2650 Hvidovre",
     "pris": 7995000,
     "kvm": null,
     "vaerelser": 5.0,
-    "byggeaar": 1939,
-    "url": "https://www.boliga.dk/bolig/2369736"
+    "byggeaar": 1932,
+    "url": "https://www.boliga.dk/bolig/2365432"
   },
   "2370408": {
     "id": "2370408",
@@ -755,15 +764,6 @@
     "byggeaar": 1947,
     "url": "https://www.boliga.dk/bolig/2382589"
   },
-  "2365432": {
-    "id": "2365432",
-    "adresse": "Ege Alle 42, 2650 Hvidovre",
-    "pris": 8245000,
-    "kvm": null,
-    "vaerelser": 5.0,
-    "byggeaar": 1932,
-    "url": "https://www.boliga.dk/bolig/2365432"
-  },
   "2343006": {
     "id": "2343006",
     "adresse": "Tureby Alle 13, 2650 Hvidovre",
@@ -772,15 +772,6 @@
     "vaerelser": 5.0,
     "byggeaar": 1932,
     "url": "https://www.boliga.dk/bolig/2343006"
-  },
-  "2342180": {
-    "id": "2342180",
-    "adresse": "Sydkærsvej 61, 2650 Hvidovre",
-    "pris": 8495000,
-    "kvm": null,
-    "vaerelser": 5.0,
-    "byggeaar": 1939,
-    "url": "https://www.boliga.dk/bolig/2342180"
   },
   "2363206": {
     "id": "2363206",
@@ -799,6 +790,15 @@
     "vaerelser": 5.0,
     "byggeaar": 1934,
     "url": "https://www.boliga.dk/bolig/2379444"
+  },
+  "2380296": {
+    "id": "2380296",
+    "adresse": "Hædersdalvej 10, 2650 Hvidovre",
+    "pris": 8495000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1950,
+    "url": "https://www.boliga.dk/bolig/2380296"
   },
   "2340852": {
     "id": "2340852",
@@ -872,15 +872,6 @@
     "byggeaar": 1953,
     "url": "https://www.boliga.dk/bolig/2379437"
   },
-  "2380296": {
-    "id": "2380296",
-    "adresse": "Hædersdalvej 10, 2650 Hvidovre",
-    "pris": 8995000,
-    "kvm": null,
-    "vaerelser": 4.0,
-    "byggeaar": 1950,
-    "url": "https://www.boliga.dk/bolig/2380296"
-  },
   "2383039": {
     "id": "2383039",
     "adresse": "Strandholms Alle 50, 2650 Hvidovre",
@@ -889,6 +880,15 @@
     "vaerelser": 6.0,
     "byggeaar": 1956,
     "url": "https://www.boliga.dk/bolig/2383039"
+  },
+  "2386582": {
+    "id": "2386582",
+    "adresse": "Rebæk Alle 54, 2650 Hvidovre",
+    "pris": 8995000,
+    "kvm": null,
+    "vaerelser": 5.0,
+    "byggeaar": 2021,
+    "url": "https://www.boliga.dk/bolig/2386582"
   },
   "2347523": {
     "id": "2347523",
@@ -907,6 +907,15 @@
     "vaerelser": 4.0,
     "byggeaar": 1967,
     "url": "https://www.boliga.dk/bolig/2357180"
+  },
+  "2388540": {
+    "id": "2388540",
+    "adresse": "Priamos Alle 3, 2650 Hvidovre",
+    "pris": 9295000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1971,
+    "url": "https://www.boliga.dk/bolig/2388540"
   },
   "2363988": {
     "id": "2363988",
