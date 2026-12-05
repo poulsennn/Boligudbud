@@ -1615,5 +1615,20 @@
     "prisnedsaettelse_antal": 0,
     "afgaaet_huse": [],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-05": {
+    "total_udbud": 129,
+    "tilgang_antal": 2,
+    "afgang_antal": 1,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Kærgårdsvej 17, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 7645000,
+        "url": "https://www.boliga.dk/bolig/2386480"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
