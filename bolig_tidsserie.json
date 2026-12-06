@@ -1630,5 +1630,20 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-06": {
+    "total_udbud": 128,
+    "tilgang_antal": 0,
+    "afgang_antal": 1,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Bredholtvej 38, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 5795000,
+        "url": "https://www.boliga.dk/bolig/2374183"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
