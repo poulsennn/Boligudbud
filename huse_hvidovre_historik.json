@@ -170,6 +170,15 @@
     "byggeaar": 1970,
     "url": "https://www.boliga.dk/bolig/2386482"
   },
+  "2389266": {
+    "id": "2389266",
+    "adresse": "Engholm Alle 30, 2650 Hvidovre",
+    "pris": 5295000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1960,
+    "url": "https://www.boliga.dk/bolig/2389266"
+  },
   "2366039": {
     "id": "2366039",
     "adresse": "Hvidovrevej 271B, 2650 Hvidovre",
@@ -746,6 +755,15 @@
     "byggeaar": 1960,
     "url": "https://www.boliga.dk/bolig/2380687"
   },
+  "2389315": {
+    "id": "2389315",
+    "adresse": "Stenstykkevej 45A, 2650 Hvidovre",
+    "pris": 7995000,
+    "kvm": null,
+    "vaerelser": 6.0,
+    "byggeaar": 1943,
+    "url": "https://www.boliga.dk/bolig/2389315"
+  },
   "2382589": {
     "id": "2382589",
     "adresse": "Hædersdalvej 53, 2650 Hvidovre",
@@ -754,6 +772,15 @@
     "vaerelser": 6.0,
     "byggeaar": 1947,
     "url": "https://www.boliga.dk/bolig/2382589"
+  },
+  "2389363": {
+    "id": "2389363",
+    "adresse": "Ege Alle 27, 2650 Hvidovre",
+    "pris": 8295000,
+    "kvm": null,
+    "vaerelser": 6.0,
+    "byggeaar": 1935,
+    "url": "https://www.boliga.dk/bolig/2389363"
   },
   "2343006": {
     "id": "2343006",
