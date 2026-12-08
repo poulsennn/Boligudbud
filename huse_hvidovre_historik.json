@@ -287,6 +287,15 @@
     "byggeaar": 1963,
     "url": "https://www.boliga.dk/bolig/2385840"
   },
+  "2389587": {
+    "id": "2389587",
+    "adresse": "Fortvænget 10, 2650 Hvidovre",
+    "pris": 5495000,
+    "kvm": null,
+    "vaerelser": 3.0,
+    "byggeaar": 1959,
+    "url": "https://www.boliga.dk/bolig/2389587"
+  },
   "2369579": {
     "id": "2369579",
     "adresse": "Brostykkevej 164, 2650 Hvidovre",
@@ -448,6 +457,15 @@
     "vaerelser": 4.0,
     "byggeaar": 1975,
     "url": "https://www.boliga.dk/bolig/2387724"
+  },
+  "2389548": {
+    "id": "2389548",
+    "adresse": "Brostykkevej 35, 2650 Hvidovre",
+    "pris": 5995000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1935,
+    "url": "https://www.boliga.dk/bolig/2389548"
   },
   "2384792": {
     "id": "2384792",
@@ -773,6 +791,15 @@
     "byggeaar": 1947,
     "url": "https://www.boliga.dk/bolig/2382589"
   },
+  "2379444": {
+    "id": "2379444",
+    "adresse": "Risbjerggårds Alle 39, 2650 Hvidovre",
+    "pris": 8245000,
+    "kvm": null,
+    "vaerelser": 5.0,
+    "byggeaar": 1934,
+    "url": "https://www.boliga.dk/bolig/2379444"
+  },
   "2389363": {
     "id": "2389363",
     "adresse": "Ege Alle 27, 2650 Hvidovre",
@@ -800,15 +827,6 @@
     "byggeaar": 1955,
     "url": "https://www.boliga.dk/bolig/2363206"
   },
-  "2379444": {
-    "id": "2379444",
-    "adresse": "Risbjerggårds Alle 39, 2650 Hvidovre",
-    "pris": 8495000,
-    "kvm": null,
-    "vaerelser": 5.0,
-    "byggeaar": 1934,
-    "url": "https://www.boliga.dk/bolig/2379444"
-  },
   "2380296": {
     "id": "2380296",
     "adresse": "Hædersdalvej 10, 2650 Hvidovre",
@@ -817,6 +835,15 @@
     "vaerelser": 4.0,
     "byggeaar": 1950,
     "url": "https://www.boliga.dk/bolig/2380296"
+  },
+  "2383039": {
+    "id": "2383039",
+    "adresse": "Strandholms Alle 50, 2650 Hvidovre",
+    "pris": 8495000,
+    "kvm": null,
+    "vaerelser": 6.0,
+    "byggeaar": 1956,
+    "url": "https://www.boliga.dk/bolig/2383039"
   },
   "2340852": {
     "id": "2340852",
@@ -890,15 +917,6 @@
     "byggeaar": 1953,
     "url": "https://www.boliga.dk/bolig/2379437"
   },
-  "2383039": {
-    "id": "2383039",
-    "adresse": "Strandholms Alle 50, 2650 Hvidovre",
-    "pris": 8995000,
-    "kvm": null,
-    "vaerelser": 6.0,
-    "byggeaar": 1956,
-    "url": "https://www.boliga.dk/bolig/2383039"
-  },
   "2386582": {
     "id": "2386582",
     "adresse": "Rebæk Alle 54, 2650 Hvidovre",
@@ -962,6 +980,15 @@
     "byggeaar": 2019,
     "url": "https://www.boliga.dk/bolig/2384326"
   },
+  "2320307": {
+    "id": "2320307",
+    "adresse": "Strandvangsvej 2, 2650 Hvidovre",
+    "pris": 9695000,
+    "kvm": null,
+    "vaerelser": 6.0,
+    "byggeaar": 1940,
+    "url": "https://www.boliga.dk/bolig/2320307"
+  },
   "2385651": {
     "id": "2385651",
     "adresse": "Sønderkær 32, 2650 Hvidovre",
@@ -988,15 +1015,6 @@
     "vaerelser": 7.0,
     "byggeaar": 2013,
     "url": "https://www.boliga.dk/bolig/2352652"
-  },
-  "2320307": {
-    "id": "2320307",
-    "adresse": "Strandvangsvej 2, 2650 Hvidovre",
-    "pris": 9975000,
-    "kvm": null,
-    "vaerelser": 6.0,
-    "byggeaar": 1940,
-    "url": "https://www.boliga.dk/bolig/2320307"
   },
   "2361587": {
     "id": "2361587",
