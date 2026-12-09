@@ -341,6 +341,15 @@
     "byggeaar": 1975,
     "url": "https://www.boliga.dk/bolig/2373763"
   },
+  "2389664": {
+    "id": "2389664",
+    "adresse": "Vedbyholm 19, 2650 Hvidovre",
+    "pris": 5695000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1976,
+    "url": "https://www.boliga.dk/bolig/2389664"
+  },
   "2374304": {
     "id": "2374304",
     "adresse": "Dansborg Alle 1A, 2650 Hvidovre",
@@ -476,6 +485,15 @@
     "byggeaar": 1968,
     "url": "https://www.boliga.dk/bolig/2384792"
   },
+  "2389880": {
+    "id": "2389880",
+    "adresse": "Sandholtvej 37, 2650 Hvidovre",
+    "pris": 6100000,
+    "kvm": null,
+    "vaerelser": 5.0,
+    "byggeaar": 1968,
+    "url": "https://www.boliga.dk/bolig/2389880"
+  },
   "2309345": {
     "id": "2309345",
     "adresse": "Grænsevej 24, 2650 Hvidovre",
@@ -593,6 +611,15 @@
     "byggeaar": 1971,
     "url": "https://www.boliga.dk/bolig/2384613"
   },
+  "2389850": {
+    "id": "2389850",
+    "adresse": "Fortvænget 20, 2650 Hvidovre",
+    "pris": 6995000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1962,
+    "url": "https://www.boliga.dk/bolig/2389850"
+  },
   "2383604": {
     "id": "2383604",
     "adresse": "Krogholtsvej 8, 2650 Hvidovre",
@@ -691,15 +718,6 @@
     "vaerelser": 4.0,
     "byggeaar": 1964,
     "url": "https://www.boliga.dk/bolig/2383679"
-  },
-  "2384023": {
-    "id": "2384023",
-    "adresse": "Kvistgårdsvej 7, 2650 Hvidovre",
-    "pris": 7495000,
-    "kvm": null,
-    "vaerelser": 4.0,
-    "byggeaar": 1976,
-    "url": "https://www.boliga.dk/bolig/2384023"
   },
   "2386172": {
     "id": "2386172",
@@ -1087,6 +1105,15 @@
     "vaerelser": 5.0,
     "byggeaar": 1945,
     "url": "https://www.boliga.dk/bolig/2389015"
+  },
+  "2389641": {
+    "id": "2389641",
+    "adresse": "Femagervej 41, 2650 Hvidovre",
+    "pris": 10495000,
+    "kvm": null,
+    "vaerelser": 7.0,
+    "byggeaar": 2004,
+    "url": "https://www.boliga.dk/bolig/2389641"
   },
   "2376370": {
     "id": "2376370",

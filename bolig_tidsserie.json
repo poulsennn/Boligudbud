@@ -1686,5 +1686,20 @@
         "url": "https://www.boliga.dk/bolig/2379444"
       }
     ]
+  },
+  "2026-12-09": {
+    "total_udbud": 136,
+    "tilgang_antal": 4,
+    "afgang_antal": 1,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Kvistgårdsvej 7, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 7495000,
+        "url": "https://www.boliga.dk/bolig/2384023"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
