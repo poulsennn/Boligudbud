@@ -1701,5 +1701,26 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-10": {
+    "total_udbud": 135,
+    "tilgang_antal": 1,
+    "afgang_antal": 2,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Fortvænget 1, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 5995000,
+        "url": "https://www.boliga.dk/bolig/2347328"
+      },
+      {
+        "adresse": "Bredegårds Alle 3, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 6350000,
+        "url": "https://www.boliga.dk/bolig/2375713"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
