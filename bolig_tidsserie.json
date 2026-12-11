@@ -1722,5 +1722,26 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-11": {
+    "total_udbud": 134,
+    "tilgang_antal": 1,
+    "afgang_antal": 2,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Enghøjen 19, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 4995000,
+        "url": "https://www.boliga.dk/bolig/2307527"
+      },
+      {
+        "adresse": "Ejstrupvej 11, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 5293000,
+        "url": "https://www.boliga.dk/bolig/2383032"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }

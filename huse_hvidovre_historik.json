@@ -1,13 +1,4 @@
 {
-  "2383032": {
-    "id": "2383032",
-    "adresse": "Ejstrupvej 11, 2650 Hvidovre",
-    "pris": 5293000,
-    "kvm": null,
-    "vaerelser": 4.0,
-    "byggeaar": 1932,
-    "url": "https://www.boliga.dk/bolig/2383032"
-  },
   "2319129": {
     "id": "2319129",
     "adresse": "Mågevej 7B, 2650 Hvidovre",
@@ -106,15 +97,6 @@
     "vaerelser": 3.0,
     "byggeaar": 1953,
     "url": "https://www.boliga.dk/bolig/2336563"
-  },
-  "2307527": {
-    "id": "2307527",
-    "adresse": "Enghøjen 19, 2650 Hvidovre",
-    "pris": 4995000,
-    "kvm": null,
-    "vaerelser": 4.0,
-    "byggeaar": 1975,
-    "url": "https://www.boliga.dk/bolig/2307527"
   },
   "2345419": {
     "id": "2345419",
@@ -934,6 +916,15 @@
     "vaerelser": 5.0,
     "byggeaar": 2021,
     "url": "https://www.boliga.dk/bolig/2386582"
+  },
+  "2391239": {
+    "id": "2391239",
+    "adresse": "Strandbovej 76, 2650 Hvidovre",
+    "pris": 8995000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1972,
+    "url": "https://www.boliga.dk/bolig/2391239"
   },
   "2347523": {
     "id": "2347523",
