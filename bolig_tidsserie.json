@@ -1743,5 +1743,20 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-12": {
+    "total_udbud": 133,
+    "tilgang_antal": 0,
+    "afgang_antal": 1,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Landlystvej 37, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 4995000,
+        "url": "https://www.boliga.dk/bolig/2371764"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
