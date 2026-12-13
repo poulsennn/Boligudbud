@@ -1758,5 +1758,26 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-13": {
+    "total_udbud": 131,
+    "tilgang_antal": 0,
+    "afgang_antal": 2,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Sjølundvej 39, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 8595000,
+        "url": "https://www.boliga.dk/bolig/2340852"
+      },
+      {
+        "adresse": "Torndalsvej 7, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 5195000,
+        "url": "https://www.boliga.dk/bolig/2370607"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
