@@ -1779,5 +1779,20 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-14": {
+    "total_udbud": 131,
+    "tilgang_antal": 1,
+    "afgang_antal": 1,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Strandbovej 93, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 9998000,
+        "url": "https://www.boliga.dk/bolig/2343322"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
