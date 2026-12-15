@@ -485,6 +485,15 @@
     "byggeaar": 1958,
     "url": "https://www.boliga.dk/bolig/2387329"
   },
+  "2391939": {
+    "id": "2391939",
+    "adresse": "Engkær 44, 2650 Hvidovre",
+    "pris": 6295000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1985,
+    "url": "https://www.boliga.dk/bolig/2391939"
+  },
   "2362483": {
     "id": "2362483",
     "adresse": "Svendebjergvej 38, 2650 Hvidovre",
@@ -683,6 +692,15 @@
     "byggeaar": 1936,
     "url": "https://www.boliga.dk/bolig/2386172"
   },
+  "2391765": {
+    "id": "2391765",
+    "adresse": "Bårsevej 26, 2650 Hvidovre",
+    "pris": 7495000,
+    "kvm": null,
+    "vaerelser": 3.0,
+    "byggeaar": 1935,
+    "url": "https://www.boliga.dk/bolig/2391765"
+  },
   "2354527": {
     "id": "2354527",
     "adresse": "Filmbyen 8C, 2650 Hvidovre",
@@ -691,6 +709,15 @@
     "vaerelser": 5.0,
     "byggeaar": 1951,
     "url": "https://www.boliga.dk/bolig/2354527"
+  },
+  "2391764": {
+    "id": "2391764",
+    "adresse": "Risbjerggårds Alle 73, 2650 Hvidovre",
+    "pris": 7985000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1938,
+    "url": "https://www.boliga.dk/bolig/2391764"
   },
   "2362040": {
     "id": "2362040",

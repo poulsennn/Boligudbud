@@ -1794,5 +1794,13 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-16": {
+    "total_udbud": 134,
+    "tilgang_antal": 3,
+    "afgang_antal": 0,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [],
+    "prisnedsaettelser_huse": []
   }
 }
