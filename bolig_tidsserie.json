@@ -1796,11 +1796,45 @@
     "prisnedsaettelser_huse": []
   },
   "2026-12-16": {
-    "total_udbud": 134,
-    "tilgang_antal": 3,
-    "afgang_antal": 0,
-    "prisnedsaettelse_antal": 0,
-    "afgaaet_huse": [],
-    "prisnedsaettelser_huse": []
+    "total_udbud": 130,
+    "tilgang_antal": 0,
+    "afgang_antal": 4,
+    "prisnedsaettelse_antal": 1,
+    "afgaaet_huse": [
+      {
+        "adresse": "Snedkerhaven 20, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 7200000,
+        "url": "https://www.boliga.dk/bolig/2387410"
+      },
+      {
+        "adresse": "Strandby Alle 46, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 8795000,
+        "url": "https://www.boliga.dk/bolig/2384713"
+      },
+      {
+        "adresse": "Kirkebroen 33, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 10495000,
+        "url": "https://www.boliga.dk/bolig/2360715"
+      },
+      {
+        "adresse": "Elme Alle 21, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 10495000,
+        "url": "https://www.boliga.dk/bolig/2376244"
+      }
+    ],
+    "prisnedsaettelser_huse": [
+      {
+        "adresse": "Krogstens Alle 38, 2650 Hvidovre",
+        "pris_for": 8895000,
+        "pris_efter": 8695000,
+        "besparelse": 200000,
+        "procent": 2.2,
+        "url": "https://www.boliga.dk/bolig/2367426"
+      }
+    ]
   }
 }
