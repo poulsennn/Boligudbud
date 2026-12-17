@@ -1836,5 +1836,44 @@
         "url": "https://www.boliga.dk/bolig/2367426"
       }
     ]
+  },
+  "2026-12-17": {
+    "total_udbud": 125,
+    "tilgang_antal": 0,
+    "afgang_antal": 5,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Fredtoftevej 17, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 8995000,
+        "url": "https://www.boliga.dk/bolig/2375813"
+      },
+      {
+        "adresse": "Greve Alle 88, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 8995000,
+        "url": "https://www.boliga.dk/bolig/2373220"
+      },
+      {
+        "adresse": "Vojensvej 51, 2610 Rødovre",
+        "kvm": null,
+        "pris": 6995000,
+        "url": "https://www.boliga.dk/bolig/2373047"
+      },
+      {
+        "adresse": "Nørbyholm 4, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 5995000,
+        "url": "https://www.boliga.dk/bolig/2387724"
+      },
+      {
+        "adresse": "Hectors Alle 11, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 9195000,
+        "url": "https://www.boliga.dk/bolig/2347523"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
