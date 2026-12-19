@@ -8,15 +8,6 @@
     "byggeaar": 1981,
     "url": "https://www.boliga.dk/bolig/2319129"
   },
-  "2379663": {
-    "id": "2379663",
-    "adresse": "Brostykkevej 198D, 2650 Hvidovre",
-    "pris": 3995000,
-    "kvm": null,
-    "vaerelser": 3.0,
-    "byggeaar": 1961,
-    "url": "https://www.boliga.dk/bolig/2379663"
-  },
   "2391047": {
     "id": "2391047",
     "adresse": "Strandholms Alle 56, 2650 Hvidovre",
@@ -106,6 +97,15 @@
     "vaerelser": 5.0,
     "byggeaar": 1931,
     "url": "https://www.boliga.dk/bolig/2345419"
+  },
+  "2392705": {
+    "id": "2392705",
+    "adresse": "Engvænget 19, 2650 Hvidovre",
+    "pris": 4995000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1975,
+    "url": "https://www.boliga.dk/bolig/2392705"
   },
   "2376504": {
     "id": "2376504",

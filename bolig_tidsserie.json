@@ -1921,5 +1921,20 @@
         "url": "https://www.boliga.dk/bolig/2369770"
       }
     ]
+  },
+  "2026-12-19": {
+    "total_udbud": 125,
+    "tilgang_antal": 1,
+    "afgang_antal": 1,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Brostykkevej 198D, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 3995000,
+        "url": "https://www.boliga.dk/bolig/2379663"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
