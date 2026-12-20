@@ -44,15 +44,6 @@
     "byggeaar": 1962,
     "url": "https://www.boliga.dk/bolig/2344081"
   },
-  "2392421": {
-    "id": "2392421",
-    "adresse": "Nymarksvej 47, 2650 Hvidovre",
-    "pris": 4695000,
-    "kvm": null,
-    "vaerelser": 4.0,
-    "byggeaar": 1961,
-    "url": "https://www.boliga.dk/bolig/2392421"
-  },
   "2334916": {
     "id": "2334916",
     "adresse": "Engvadvej 5, 2650 Hvidovre",
@@ -629,15 +620,6 @@
     "byggeaar": 1941,
     "url": "https://www.boliga.dk/bolig/2331136"
   },
-  "2377881": {
-    "id": "2377881",
-    "adresse": "Planteheldvej 26, 2650 Hvidovre",
-    "pris": 7495000,
-    "kvm": null,
-    "vaerelser": 4.0,
-    "byggeaar": 1976,
-    "url": "https://www.boliga.dk/bolig/2377881"
-  },
   "2378954": {
     "id": "2378954",
     "adresse": "Vesterkærsvej 18, 2650 Hvidovre",
@@ -673,15 +655,6 @@
     "vaerelser": 3.0,
     "byggeaar": 1935,
     "url": "https://www.boliga.dk/bolig/2391765"
-  },
-  "2354527": {
-    "id": "2354527",
-    "adresse": "Filmbyen 8C, 2650 Hvidovre",
-    "pris": 7950000,
-    "kvm": null,
-    "vaerelser": 5.0,
-    "byggeaar": 1951,
-    "url": "https://www.boliga.dk/bolig/2354527"
   },
   "2391764": {
     "id": "2391764",

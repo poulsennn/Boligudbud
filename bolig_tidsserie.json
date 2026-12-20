@@ -1936,5 +1936,32 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-20": {
+    "total_udbud": 122,
+    "tilgang_antal": 0,
+    "afgang_antal": 3,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Filmbyen 8C, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 7950000,
+        "url": "https://www.boliga.dk/bolig/2354527"
+      },
+      {
+        "adresse": "Planteheldvej 26, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 7495000,
+        "url": "https://www.boliga.dk/bolig/2377881"
+      },
+      {
+        "adresse": "Nymarksvej 47, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 4695000,
+        "url": "https://www.boliga.dk/bolig/2392421"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
