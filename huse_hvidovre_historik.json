@@ -539,6 +539,15 @@
     "byggeaar": 1954,
     "url": "https://www.boliga.dk/bolig/2388539"
   },
+  "2383604": {
+    "id": "2383604",
+    "adresse": "Krogholtsvej 8, 2650 Hvidovre",
+    "pris": 6970000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1955,
+    "url": "https://www.boliga.dk/bolig/2383604"
+  },
   "2384613": {
     "id": "2384613",
     "adresse": "Engvænget 11, 2650 Hvidovre",
@@ -556,15 +565,6 @@
     "vaerelser": 4.0,
     "byggeaar": 1962,
     "url": "https://www.boliga.dk/bolig/2389850"
-  },
-  "2383604": {
-    "id": "2383604",
-    "adresse": "Krogholtsvej 8, 2650 Hvidovre",
-    "pris": 7175000,
-    "kvm": null,
-    "vaerelser": 4.0,
-    "byggeaar": 1955,
-    "url": "https://www.boliga.dk/bolig/2383604"
   },
   "2309690": {
     "id": "2309690",

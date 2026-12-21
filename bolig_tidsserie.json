@@ -1963,5 +1963,22 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-21": {
+    "total_udbud": 122,
+    "tilgang_antal": 0,
+    "afgang_antal": 0,
+    "prisnedsaettelse_antal": 1,
+    "afgaaet_huse": [],
+    "prisnedsaettelser_huse": [
+      {
+        "adresse": "Krogholtsvej 8, 2650 Hvidovre",
+        "pris_for": 7175000,
+        "pris_efter": 6970000,
+        "besparelse": 205000,
+        "procent": 2.9,
+        "url": "https://www.boliga.dk/bolig/2383604"
+      }
+    ]
   }
 }
