@@ -1980,5 +1980,13 @@
         "url": "https://www.boliga.dk/bolig/2383604"
       }
     ]
+  },
+  "2026-12-22": {
+    "total_udbud": 123,
+    "tilgang_antal": 1,
+    "afgang_antal": 0,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [],
+    "prisnedsaettelser_huse": []
   }
 }
