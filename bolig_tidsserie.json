@@ -1988,5 +1988,32 @@
     "prisnedsaettelse_antal": 0,
     "afgaaet_huse": [],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-23": {
+    "total_udbud": 121,
+    "tilgang_antal": 1,
+    "afgang_antal": 3,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Brostykkevej 35, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 5995000,
+        "url": "https://www.boliga.dk/bolig/2389548"
+      },
+      {
+        "adresse": "Engstrupgårdsvej 38, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 4595000,
+        "url": "https://www.boliga.dk/bolig/2344081"
+      },
+      {
+        "adresse": "Strandholms Alle 56, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 3995000,
+        "url": "https://www.boliga.dk/bolig/2391047"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
