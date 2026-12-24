@@ -1069,23 +1069,5 @@
     "vaerelser": 8.0,
     "byggeaar": 1924,
     "url": "https://www.boliga.dk/bolig/2337330"
-  },
-  "2357175": {
-    "id": "2357175",
-    "adresse": "Krogstens Alle 70, 2650 Hvidovre",
-    "pris": 13885000,
-    "kvm": null,
-    "vaerelser": 6.0,
-    "byggeaar": 2023,
-    "url": "https://www.boliga.dk/bolig/2357175"
-  },
-  "2363446": {
-    "id": "2363446",
-    "adresse": "Nordvang 4, 2610 Rødovre",
-    "pris": 10995000,
-    "kvm": null,
-    "vaerelser": 6.0,
-    "byggeaar": 1937,
-    "url": "https://www.boliga.dk/bolig/2363446"
   }
 }

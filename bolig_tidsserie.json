@@ -2015,5 +2015,26 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-24": {
+    "total_udbud": 119,
+    "tilgang_antal": 0,
+    "afgang_antal": 2,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Krogstens Alle 70, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 13885000,
+        "url": "https://www.boliga.dk/bolig/2357175"
+      },
+      {
+        "adresse": "Nordvang 4, 2610 Rødovre",
+        "kvm": null,
+        "pris": 10995000,
+        "url": "https://www.boliga.dk/bolig/2363446"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
