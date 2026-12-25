@@ -2036,5 +2036,20 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-25": {
+    "total_udbud": 118,
+    "tilgang_antal": 0,
+    "afgang_antal": 1,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Grænsevej 24, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 6295000,
+        "url": "https://www.boliga.dk/bolig/2309345"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
