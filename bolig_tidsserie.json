@@ -2075,5 +2075,22 @@
     "prisnedsaettelse_antal": 0,
     "afgaaet_huse": [],
     "prisnedsaettelser_huse": []
+  },
+  "2026-12-29": {
+    "total_udbud": 118,
+    "tilgang_antal": 0,
+    "afgang_antal": 0,
+    "prisnedsaettelse_antal": 1,
+    "afgaaet_huse": [],
+    "prisnedsaettelser_huse": [
+      {
+        "adresse": "Engstrupgårdsvej 63, 2650 Hvidovre",
+        "pris_for": 5095000,
+        "pris_efter": 4895000,
+        "besparelse": 200000,
+        "procent": 3.9,
+        "url": "https://www.boliga.dk/bolig/2376504"
+      }
+    ]
   }
 }

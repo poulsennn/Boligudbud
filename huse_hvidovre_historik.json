@@ -71,6 +71,15 @@
     "byggeaar": 1953,
     "url": "https://www.boliga.dk/bolig/2336563"
   },
+  "2376504": {
+    "id": "2376504",
+    "adresse": "Engstrupgårdsvej 63, 2650 Hvidovre",
+    "pris": 4895000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1961,
+    "url": "https://www.boliga.dk/bolig/2376504"
+  },
   "2345419": {
     "id": "2345419",
     "adresse": "Frydenstrands Alle 28, 2650 Hvidovre",
@@ -88,15 +97,6 @@
     "vaerelser": 4.0,
     "byggeaar": 1975,
     "url": "https://www.boliga.dk/bolig/2392705"
-  },
-  "2376504": {
-    "id": "2376504",
-    "adresse": "Engstrupgårdsvej 63, 2650 Hvidovre",
-    "pris": 5095000,
-    "kvm": null,
-    "vaerelser": 4.0,
-    "byggeaar": 1961,
-    "url": "https://www.boliga.dk/bolig/2376504"
   },
   "2386362": {
     "id": "2386362",
