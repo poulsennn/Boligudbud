@@ -638,6 +638,15 @@
     "byggeaar": 1935,
     "url": "https://www.boliga.dk/bolig/2391765"
   },
+  "2389315": {
+    "id": "2389315",
+    "adresse": "Stenstykkevej 45A, 2650 Hvidovre",
+    "pris": 7795000,
+    "kvm": null,
+    "vaerelser": 6.0,
+    "byggeaar": 1943,
+    "url": "https://www.boliga.dk/bolig/2389315"
+  },
   "2391764": {
     "id": "2391764",
     "adresse": "Risbjerggårds Alle 73, 2650 Hvidovre",
@@ -700,15 +709,6 @@
     "vaerelser": 5.0,
     "byggeaar": 1960,
     "url": "https://www.boliga.dk/bolig/2380687"
-  },
-  "2389315": {
-    "id": "2389315",
-    "adresse": "Stenstykkevej 45A, 2650 Hvidovre",
-    "pris": 7995000,
-    "kvm": null,
-    "vaerelser": 6.0,
-    "byggeaar": 1943,
-    "url": "https://www.boliga.dk/bolig/2389315"
   },
   "2382589": {
     "id": "2382589",
