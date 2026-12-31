@@ -35,6 +35,15 @@
     "byggeaar": 1961,
     "url": "https://www.boliga.dk/bolig/2392421"
   },
+  "2393833": {
+    "id": "2393833",
+    "adresse": "Strandløbervej 41, 2650 Hvidovre",
+    "pris": 4695000,
+    "kvm": null,
+    "vaerelser": 4.0,
+    "byggeaar": 1957,
+    "url": "https://www.boliga.dk/bolig/2393833"
+  },
   "2334916": {
     "id": "2334916",
     "adresse": "Engvadvej 5, 2650 Hvidovre",
@@ -349,15 +358,6 @@
     "vaerelser": 5.0,
     "byggeaar": 2019,
     "url": "https://www.boliga.dk/bolig/2330716"
-  },
-  "2364938": {
-    "id": "2364938",
-    "adresse": "Avedøre Tværvej 72, 2650 Hvidovre",
-    "pris": 5850000,
-    "kvm": null,
-    "vaerelser": 5.0,
-    "byggeaar": 2019,
-    "url": "https://www.boliga.dk/bolig/2364938"
   },
   "2373767": {
     "id": "2373767",

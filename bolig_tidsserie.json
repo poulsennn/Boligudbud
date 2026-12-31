@@ -2109,5 +2109,20 @@
         "url": "https://www.boliga.dk/bolig/2389315"
       }
     ]
+  },
+  "2026-12-31": {
+    "total_udbud": 118,
+    "tilgang_antal": 1,
+    "afgang_antal": 1,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Avedøre Tværvej 72, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 5850000,
+        "url": "https://www.boliga.dk/bolig/2364938"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
