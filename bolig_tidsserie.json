@@ -2124,5 +2124,26 @@
       }
     ],
     "prisnedsaettelser_huse": []
+  },
+  "2027-01-01": {
+    "total_udbud": 116,
+    "tilgang_antal": 0,
+    "afgang_antal": 2,
+    "prisnedsaettelse_antal": 0,
+    "afgaaet_huse": [
+      {
+        "adresse": "Strandby Alle 12, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 5495000,
+        "url": "https://www.boliga.dk/bolig/2385840"
+      },
+      {
+        "adresse": "Brøndbyskel 20, 2650 Hvidovre",
+        "kvm": null,
+        "pris": 7195000,
+        "url": "https://www.boliga.dk/bolig/2304607"
+      }
+    ],
+    "prisnedsaettelser_huse": []
   }
 }
